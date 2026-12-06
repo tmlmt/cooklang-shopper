@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.24.1
+
+[compare changes](https://github.com/tmlmt/cooklang-shopper/compare/v0.24.0...v0.24.1)
+
+### 🩹 Fixes
+
+- **layout:** Correctly detect recipe page to determine header display ([bbe753c](https://github.com/tmlmt/cooklang-shopper/commit/bbe753c))
+
+### ❤️ Contributors
+
+- Thomas Lamant ([@tmlmt](https://github.com/tmlmt))
+
 ## v0.24.0
 
 [compare changes](https://github.com/tmlmt/cooklang-shopper/compare/v0.23.0...v0.24.0)
