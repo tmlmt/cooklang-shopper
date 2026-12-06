@@ -19,7 +19,7 @@ const { isAdmin } = useRole();
 // Header menus
 //---------------
 
-const { $localePath, $localeRoute, $ts } = useI18n();
+const { $localePath, $localeRoute, $ts, $getRouteName } = useI18n();
 
 const authMenuItem = computed<DropdownMenuItem>(() =>
   loggedIn.value
@@ -61,9 +61,7 @@ const permanentMenuItems = computed<DropdownMenuItem[]>(() => [
 const { mobileHeaderMenuItems, desktopHeaderMenuItems, headerActionItems } =
   useHeaderMenu();
 
-const isRecipePage = computed(() =>
-  route.path.startsWith($localePath({ name: "recipe" })),
-);
+const isRecipePage = computed(() => $getRouteName(route) === "recipe-path");
 
 const headerOpen = ref(false);
 
